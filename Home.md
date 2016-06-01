@@ -1,10 +1,10 @@
 Welcome to the notice-board wiki!
 
 * Main page
-** Show logo in page header
-** Show list of categories
-** Show list of recent ads
-** Show footer
+- Show logo in page header
+- Show list of categories
+- Show list of recent ads
+- Show footer
 
 * Category
 * Search by phrase
